@@ -1,12 +1,12 @@
 ﻿# AI Skills 工程集合
 
-> 一套面向 AI 多媒体创作的 Skills 集合 — 涵盖文生图、图生图、文生视频、图生视频、AI 音乐、电影级音乐 MV、爆款短剧、跨朝代婚礼电影、脱口秀视频、技术文章、学习手册、企业门户、小鹅通课程下载备份、A 股量化分析与技能数据抓取、通用任务编排，以及战略思考与决策。
+> 一套面向 AI 多媒体创作的 Skills 集合 — 涵盖文生图、图生图、文生视频、图生视频、AI 音乐、电影级音乐 MV、爆款短剧、跨朝代婚礼电影、脱口秀视频、技术文章、学习手册、工业教程 HTML、企业门户、小鹅通课程下载备份、Boss 直聘岗位市场分析与求职辅助、A 股量化分析与技能数据抓取、通用任务编排，以及战略思考与决策。
 
 [![Platform](https://img.shields.io/badge/Platform-TRAE-blue)]()
 [![Node.js](https://img.shields.io/badge/Node.js-12%2B-green)]()
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)]()
 [![License](https://img.shields.io/badge/License-Personal%20Use-lightgrey)]()
-[![Skills](https://img.shields.io/badge/Skills-27-orange)]()
+[![Skills](https://img.shields.io/badge/Skills-29-orange)]()
 
 ---
 
@@ -29,6 +29,7 @@
   - [技能数据抓取](#技能数据抓取)
   - [个人开发分身](#个人开发分身)
   - [任务编排](#任务编排)
+  - [求职与职场](#求职与职场)
 - [朝代列表](#朝代列表)
 - [婚礼电影方案对比](#婚礼电影方案对比)
 - [通用注意事项](#通用注意事项)
@@ -40,7 +41,7 @@
 
 ## 简介
 
-本工程聚合了 **26 个独立 Skills**（外加 8 个技能数据抓取子技能），覆盖 AI 创作与数据分析的核心场景：**图片生成、视频生成、音乐创作、音乐下载、小鹅通课程下载、电影级音乐 MV、爆款短剧、跨时空婚礼电影、脱口秀视频、技术文章、学习手册、企业门户网站、全网深度画像、A 股操盘分析、首板洗盘选股、龙虎榜涨停推荐、一阳指量化扫描、软件开发流程编排、个人开发分身、通用任务编排、战略思考与决策、技能数据抓取**。
+本工程聚合了 **28 个独立 Skills**（外加 8 个技能数据抓取子技能），覆盖 AI 创作与数据分析的核心场景：**图片生成、视频生成、音乐创作、音乐下载、小鹅通课程下载、电影级音乐 MV、爆款短剧、跨时空婚礼电影、脱口秀视频、技术文章、学习手册、工业自动化教程 HTML、企业门户网站、全网深度画像、Boss 直聘岗位市场分析与求职辅助、A 股操盘分析、首板洗盘选股、龙虎榜涨停推荐、一阳指量化扫描、软件开发流程编排、个人开发分身、通用任务编排、战略思考与决策、技能数据抓取**。
 
 **核心亮点：**
 
@@ -56,6 +57,8 @@
 - **A 股分析**：个股六维诊断、市场选股、行情复盘、首板洗盘选股、龙虎榜 T+3 模型、一阳指战法扫描，报告统一为 Markdown（`{报告完整中文名称}-{YYYY-MM-DD}.md`）
 - **技能数据抓取**：8 个主流 Skill 市场（Smithery、ClaudeSkills 等）的批量抓取备份工具
 - **课程备份**：小鹅通已购课程批量下载（登录 Cookie + 权限探测 + HLS 解密 + 硬链接去重），未提供 Cookie 时先引导用户从浏览器导出
+- **工业教程**：基于真实设备截图与代码生成单文件离线 HTML 教程（base64 内嵌图、逐行注释代码、流程图、排查表），截图联系表 ground truth + 字节级反向校验 + 多维审查
+- **求职市场洞察**：Boss 直聘岗位市场分析、岗位推荐、简历诊断优化、面试准备，以及可选的定时自动投递与消息自动回复；cookie 凭证与个人隐私有强制脱敏与本地化约束
 
 ---
 
@@ -76,9 +79,11 @@
 | `tech-article-craft` | 自包含技术文章生成器（内联 CSS/JS HTML + AI 配图 + 图表组件） | GenerateImage + WebSearch/WebFetch | 无（纯模板生成） | 单篇约 5–15 分钟 |
 | `learning-handbook-pipeline` | 图文并茂 PDF 学习手册生成流水线（三技能协作） | guizang 插图 + fireworks 图表 + design-taste-frontend | Node.js（Puppeteer）、Python（PyMuPDF 验证） | 单本约 20–60 分钟 |
 | `markdown-to-pdf` | Markdown → PDF 保真转换（表格/代码/SVG/告警块/脚注全保留，零 npm 依赖） | 内置 marked + 系统 Chrome/Edge 无头打印 + 字体表探测 | Node.js 18+、Chrome/Edge、Python+PyMuPDF（可选自检） | 单文件约 0.7 秒 |
+| `industrial-tutorial-html` | 工业自动化/上位机视觉教程 HTML 生成器（真实设备截图 + 代码 → 单文件离线图文教程） | 可选 fireworks-tech-graph / frontend-design（缺失自动降级） | Python 3.8+（Pillow）或 Node.js 18+（sharp / jimp），二选一 | 单篇视截图数量而定 |
 | `enterprise-portal-generator` | 企业门户网站一键生成器（6 页生产级网站 + 12 行业预设） | GenerateImage（Hero 图） | 无（纯 HTML/CSS/JS 模板） | 单站点约 10–30 分钟 |
 | `music-downloader` | 国内 5 大音乐平台歌曲下载器（MP3 + LRC 歌词） | 网易云/QQ/酷狗/咪咕/汽水 API | Python 3.8+ | 单首约 3–10 秒 |
 | `xiaoe-course-downloader` | 小鹅通已购课程批量下载与备份（Cookie 引导 + 权限探测 + HLS 解密 + 清单） | 小鹅通 H5 接口（xet/xiaoeknow） | Python 3.10+（requests/pycryptodome）、FFmpeg | 视课程量而定（可断点续跑） |
+| `boss-job-market-insight` | Boss 直聘岗位市场分析与求职助手（市场分析 / 岗位推荐 / 简历诊断优化 / 面试准备 / 可选自动投递与消息回复） | Boss 直聘接口（需登录 cookie + `__zp_stoken__`）+ 浏览器自动化（可选 patchright） | Python 3.7+ 或 Node.js 18+（采集器双语言等价）；markdown / matplotlib 可选 | 采集受风控限速（JD 间隔 ≥15s，单会话 ≤40 分钟） |
 | `a-stock-operator` | A 股市场操盘手（个股六维诊断 + 市场资讯选股推荐） | 东方财富 API（12 端点）+ 财联社等 5 大财经网站 | 无（纯规范型，通过 MCP 调用 API） | 个股诊断约 2–5 分钟，市场报告约 5–10 分钟 |
 | `a-stock-operator-v2` | A 股行情复盘 + 个股诊断（情绪温度计 + 板块轮动专题 + 双权重评分） | 东方财富/腾讯/新浪公开 API + 财联社 | Python 3.10+ | 全流程约 5–10 分钟（`collect_all.py` 一条命令） |
 | `a-stock-yiyangzhi` | A 股一阳指战法量化扫描（转势/开门 + 主线标签 + 可靠性优化） | 东方财富/腾讯公开接口 | Python 3.12+（numpy/requests） | 全市场扫描约 3–8 分钟 |
@@ -172,6 +177,10 @@ skills/
 │   └── scripts/
 │       ├── md2pdf.mjs                 # 转换器（零 npm 依赖）
 │       └── verify_pdf.py              # PDF 产物自检
+├── industrial-tutorial-html/          # 工业自动化/上位机教程 HTML（双运行时）
+│   ├── SKILL.md                       # 五阶段 + 13 条铁律 + 12 类缺陷排查
+│   ├── references/                    # style-guide / review-checklist
+│   └── scripts/                       # contact_sheet / verify_html / check_structure / package_skill（.py + .mjs 镜像）
 ├── enterprise-portal-generator/       # 企业门户生成
 │   ├── SKILL.md
 │   └── references/                    # 4 个引用文件
@@ -188,6 +197,12 @@ skills/
 │   ├── SKILL.md                       # 含「缺少 Cookie 时」引导流程
 │   ├── references/api.md              # H5 接口速查
 │   └── scripts/                       # run / fetch_catalog / download / gen_report
+├── boss-job-market-insight/           # Boss 直聘岗位市场分析与求职助手
+│   ├── SKILL.md                       # 6 大功能 + 交互路由 + 风控军规 + 隐私合规
+│   ├── README.md                      # 产品说明
+│   ├── assets/                        # 业务流程图（svg/png）
+│   ├── references/                    # 市场分析 / 岗位推荐 / 简历诊断优化 / 面试 / 自动投递 / 自动回复 / 画像素材
+│   └── scripts/                       # collect.py|js（双语言采集）、doctor、chat_watch、pw_apply、pw_chat_send
 │
 ├── a-stock-operator/                  # A 股操盘手（纯规范型）
 │   └── SKILL.md
@@ -693,6 +708,35 @@ python xiaoe-course-downloader/scripts/run.py \
 
 ---
 
+#### 11a. industrial-tutorial-html — 工业自动化/上位机视觉教程 HTML 生成器
+
+把**真实设备截图 + 实操流程 + 代码**整理成单文件离线图文教程：base64 内嵌图片、逐行中文注释代码、流程图、参数表与排查表，输出一个 HTML 即可 `file://` 直接打开。方法论沉淀自「九点标定抓取示例」「12 点标定示例讲解」两次完整开发过程。
+
+**五阶段工作流：** 大纲确认（模糊大纲先过用户确认）→ 素材 ground truth（截图联系表 + Read 目检 + 工程源文件对照）→ 编写 `build_xxx` 生成脚本（模板 + 图片压缩 base64 内嵌）→ 构建与字节级校验 → 五维审查（图文一致 / 技术准确 / 内容完整 / 工程产物 / 证据优先级）
+
+**双运行时镜像：** Python 3.8+（Pillow）或 Node.js 18+（sharp / jimp），脚本功能与输入格式一致，按机器环境任选其一；**build 与 verify 必须同一运行时**（JPEG 编码器字节不兼容，混用会全量误报 MISSING）。
+
+**关键校验：**
+
+```bash
+# 1. 联系表 ground truth（截图 -> Read 目检）
+python <skill>/scripts/contact_sheet.py <截图目录>
+# 2. 构建
+python -I build_xxx.py
+# 3. 字节级校验：ALL MATCH: True 才交付
+python -I <skill>/scripts/verify_html.py <标题>.html <映射.json>
+# 4. 结构回归：TOC/锚点/章节号/图号/alt==图注/孤立行，STRUCTURE OK: True
+python -X utf8 <skill>/scripts/check_structure.py <标题>.html
+```
+
+**核心铁律：** 先联系表后配图（图注与图片错乱是最高频缺陷）；一切以截图为准；关键数值脚本复算不抄旧稿；多源数值冲突写区间并注明权威源；协议与代码闭环、矛盾直说；改完即重建并全量回归；敏感信息（IP/账号/路径/Token）按用户要求脱敏，禁止写入密钥。
+
+**可选依赖（缺失自动降级）：** `fireworks-tech-graph`（复杂流程图 SVG）缺失时用页内 flowline 胶囊 + 手写简洁 SVG；`frontend-design`（视觉打磨）缺失时直接按 `references/style-guide.md` 实现，不阻塞交付。
+
+> **产物落点**：`<标题>.html` 写到当前会话工作目录；优先 ≤2.5MB，截图多时 4~5MB 需报告实际大小。
+
+---
+
 #### 12. enterprise-portal-generator — 企业门户网站一键生成器
 
 从单一用户简介生成**完整、生产就绪的 6 页企业门户网站**（首页/产品/新闻/关于/招聘/咨询），自适应 12 个行业预设。
@@ -971,6 +1015,47 @@ node superagent-orchestrator/scripts/smoke.mjs
 
 ---
 
+### 求职与职场
+
+#### 22. boss-job-market-insight — Boss 直聘岗位市场分析与求职助手
+
+以 Boss 直聘为数据源的求职全链路助手，覆盖 **A 市场分析 / B 岗位推荐 / C 简历诊断优化 / D 自动投递 / E 消息自动回复 / F 面试准备** 六个功能，A/B/C 可共用同一份采集数据，D/E/F 为可选增强且默认关闭。
+
+| 功能 | 输入 | 输出 |
+|---|---|---|
+| A 职场市场分析 | 城市/省市 + 职位 + Boss cookie | 多维度市场分析报告（Markdown + HTML/PDF + 图表） |
+| B 岗位推荐 | 求职偏好（薪资/方向/行业/年限/城市）+ cookie | 默认 5–10 个匹配岗位清单与理由 |
+| C 简历诊断优化 | 简历文件（可选 + cookie 实时市场口径） | 单一合并文档 `简历诊断与优化_YYYYMMDD.md`（诊断→方案→优化稿 A/B 双版本） |
+| D 自动投递（默认关闭） | 简历/偏好 + cookie + 明确开启指令 | 定时发现高匹配职位→确认门→投递→审计日志 |
+| E 消息自动回复（默认关闭） | 简历 + 个人描述 + cookie + 明确开启指令 | 未读消息→基于真实来源生成回复→发送/自动发简历→日志 |
+| F 面试准备（可选） | 目标岗位 JD + 简历/素材库 | 面试准备文档（核心要求 / 自我介绍 / STAR 讲法 / 追问 / 反问 / 优先级） |
+
+**关键机制：**
+
+- **交互路由（Step 0）**：先判断用户给出了哪些资源（城市/职位、偏好、简历、cookie），推断意图并向用户确认；仅提供 cookie 时必须询问目的，不擅自选功能
+- **Cookie 获取引导**：Boss 搜索接口有浏览器环境验证，必须提供登录态且含 `__zp_stoken__` 的 cookie；请求 cookie 时完整输出从 `joblist.json` 复制 cURL 的步骤与自检清单（不登录、不绕过验证）
+- **风控军规**：搜索翻页间隔 ≥5s、JD ≥15s、每 10 条落盘；单关键词 ≤6 页、单会话 JD ≤150 条；`code=36/37` 立即停；断点续采、空结果不覆盖已有快照；写操作间隔 ≥30s 且默认先演练（rehearsal），正式投递/发送需明确指令并二次确认
+- **隐私与合规**：cookie 等同登录凭证，禁止写入任何产物/报告/日志或完整回显；简历含手机号/身份证/住址等敏感字段强制脱敏；`profile.yaml` / `career_assets.md` / 台账等个人资料仅本地使用，不提交仓库
+- **可移植与降级**：产物一律落当前工作目录 `boss_insight_YYYYMMDD/`；采集器 `scripts/collect.py`（Python ≥3.7 纯标准库）与 `scripts/collect.js`（Node ≥18 全局 fetch）双语言等价，自动选环境；`scripts/doctor.py` 一键自检；写操作浏览器自动化依赖可选 `patchright`（Chrome + persistent context），缺失时降级为用户抓包或手动操作；PDF 优先 Edge/Chrome 无头打印，无浏览器时交付自包含 HTML
+- **可选增强技能**：`fireworks-tech-graph`（SVG 图表）、`frontend-design`（HTML 视觉美化），缺失时走内建规范/基础 CSS，不阻塞主流程
+
+**用法：**
+
+```bash
+# 环境自检（Python/Node、cookie 是否含 __zp_stoken__、技能文件与可选依赖）
+python boss-job-market-insight/scripts/doctor.py
+
+# 市场分析采集（最小调用只需 --query；--out-dir 默认 ./boss_insight_当天日期/data）
+python boss-job-market-insight/scripts/collect.py --query "上位机" --city 101190400
+
+# 消息未读查看（功能 E 读通道，只读；--once 查看一次，--interval 定时轮询下限 120s）
+python boss-job-market-insight/scripts/chat_watch.py --once
+```
+
+> 适用：分析某城市/职位岗位市场、按偏好推荐公司岗位、结合实时市场数据诊断并优化简历、准备目标岗位面试，以及按需开启的定时投递与消息自动回复。
+
+---
+
 ## 朝代列表
 
 timeless-wedding 和 timeless-wedding-volc 均支持以下 13 个中国历史朝代：
@@ -1043,6 +1128,8 @@ timeless-wedding 和 timeless-wedding-volc 均支持以下 13 个中国历史朝
 
 9. **FFmpeg 降级**：若 FFmpeg < 4.4，自动使用 `concat demuxer` 无转场拼接。
 
+10. **求职数据隐私**：Boss 直聘 cookie 等同登录凭证，禁止写入任何产物/报告/日志；简历与 `profile.yaml` / 求职台账等个人资料仅限本地使用、不提交仓库，采集结束提醒用户删除或妥善保管 `boss_cookie.txt`。
+
 ---
 
 ## 故障排查
@@ -1067,6 +1154,12 @@ timeless-wedding 和 timeless-wedding-volc 均支持以下 13 个中国历史朝
 | Wav2Lip `face not detected` | 首帧人物面部不清晰 | 使用面部清晰可见的首帧，调整 `pads` 参数扩大检测边界 |
 | 脱口秀场景间画面不连贯 | i2i 重托管失败 | 检查 `state.json` 中的 `rehosted.url` 字段 |
 | A 股技能报告找不到 | 报告写到 cwd 根目录 | 检查运行时当前工作目录，或设置 `A_STOCK_OUT` / `LHB_OUT` / `YZ_OUT` |
+| Boss 采集返回 `code=36` / `code=37` | 账户异常 / 环境风控 | 立即停止当前通道；`code=37` 可换匿名通道试一次仍失败即停；重新从已验证会话导出 cookie |
+| Boss cookie 无效或提示缺 stoken | cookie 不含 `__zp_stoken__` 或从错误请求复制 | 按引导先打开职位列表页待加载完成，F12 → Network 过滤 `joblist` → Copy as cURL (bash) 完整粘贴 |
+| Boss 写操作页面变 `about:blank` | 原生 Playwright 被平台识别 | 安装 `patchright`（`pip install patchright`）走 Chrome persistent context，或降级为用户抓包/手动操作 |
+| Boss 报告生成时中文 PDF 失败 | 输出路径含中文或环境无浏览器 | 先打印到 ASCII 临时名再复制；无浏览器时交付图片 base64 内嵌的自包含 HTML |
+| 工业教程 `verify_html` 全部 MISSING | build 与 verify 混用运行时 | Python 构建配 Python 校验或 Node 配 Node（JPEG 编码器字节不兼容） |
+| 工业教程联系表中文标签变方框 | jimp 纯 JS 不绘制中文标签 | 改用 Node + sharp（SVG 文字渲染），或接受序号标签并按 stdout 对照表核对 |
 
 ---
 
@@ -1090,7 +1183,9 @@ timeless-wedding 和 timeless-wedding-volc 均支持以下 13 个中国历史朝
 | 脱口秀 — 可灵生态 | `talkshow-studio-kling` | Kling Video 3.0，720P 原生口型 |
 | 撰写可发布的技术文章 | `tech-article-craft` | 自包含 HTML + AI 配图 + 13 种图表组件 |
 | 制作图文并茂的 PDF 学习手册 | `learning-handbook-pipeline` | 三技能协作 + Puppeteer 转 PDF |
+| 把设备截图 / 实操流程 / 代码整理成图文教程 HTML | `industrial-tutorial-html` | 截图联系表 ground truth + 单文件离线 HTML + 字节级/结构双重校验 |
 | 把已有 Markdown 批量转成 PDF | `markdown-to-pdf` | 表格/代码/SVG 零丢失 + 产物自检 |
+| 分析某城市某岗位市场 / 推荐岗位 / 简历诊断 / 面试准备 | `boss-job-market-insight` | Boss 直聘真实岗位数据 + 六功能组合 + 风控与隐私约束 |
 | 生成企业门户网站 | `enterprise-portal-generator` | 6 页生产级网站 + 12 行业预设 + 60+ 项预飞检查 |
 | A 股个股诊断分析 | `a-stock-operator` | 六维评分体系 + 12 API 实时数据 + 6 层验证 |
 | A 股市场行情与选股 | `a-stock-operator` | 涨停池 + 板块排行 + 龙虎榜 + 情绪指标 |

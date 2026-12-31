@@ -1,0 +1,39 @@
+{
+  "_comment": "内置市场关键词基线（功能C无cookie时使用）。来源：2026-12月三期Boss直聘苏州实测。星级=市场需求60%+技术重点40%综合评级。基线为苏州口径，其他城市/时效变化后建议用实时数据刷新。",
+  "_usage": "resume-review.md Step 3.1：命中检查按星级分层；缺失检查只看4星及以上。用户提供简历后，将简历技能与下列关键词做精确/近义匹配（近义表见 synonyms）。",
+  "domains": {
+    "upper-computer-machine-vision": {
+      "label": "上位机/机器视觉",
+      "source": "2026-12-29期 苏州 90岗 实测",
+      "keywords": {
+        "5star": ["C#/.NET", "TCP/IP/Socket", "多线程/异步", "视觉综合检测"],
+        "4star": ["需求分析/方案设计", "技术文档", "视觉选型/打光/标定", "C++", "WPF+MVVM", "串口RS232/485", "PLC通信", "Modbus", "运动控制卡SDK二次开发", "软硬件联调", "现场调试/出差"],
+        "3star": ["Qt/QML", "MySQL", "Halcon", "状态监控/报警/配方", "SQL Server", "SECS/GEM", "问题定位"],
+        "2star": ["WinForm", "设计模式", "Python", "MES对接", "EtherCAT", "OPC UA", "私有协议", "SQLite", "报表/数据追溯", "Git", "雷赛/固高控制卡", "九点/手眼标定", "OpenCV", "VisionPro/VM", "缺陷检测", "驱动框架DLL封装", "单元测试", "LabVIEW", "伺服调试", "电子凸轮"],
+        "1star": ["AI辅助编码", "MFC", "CAN/GPIB", "3D视觉/深度学习"]
+      }
+    },
+    "java-backend": {
+      "label": "Java 后端",
+      "source": "2026-12-21期 苏州 60岗 实测（4星及以下条目为近似，建议实时数据刷新）",
+      "keywords": {
+        "5star": ["Spring全家桶(SpringBoot/MVC)", "MySQL", "微服务SpringCloud", "Redis"],
+        "4star": ["MyBatis/JPA", "消息队列(RabbitMQ/Kafka)", "JUC并发编程", "Docker", "分布式/高并发", "Git", "Linux"],
+        "3star": ["AI/大模型应用(LLM)", "设计模式", "MongoDB", "定时任务(XXL-Job)", "前端(Vue/React)", "单元测试"],
+        "2star": ["Kubernetes", "Netty", "分库分表", "JVM调优", "WebSocket"],
+        "1star": ["大数据组件(Hadoop/Flink)", "云原生服务网格"]
+      }
+    }
+  },
+  "synonyms": {
+    "C#/.NET": ["c#", "csharp", ".net", "netcore", "dotnet", "wpf", "winform"],
+    "TCP/IP/Socket": ["tcp", "socket", "网络通信", "长连接"],
+    "串口RS232/485": ["串口", "rs232", "rs485", "232", "485", "serial"],
+    "PLC通信": ["plc", "西门子", "三菱", "欧姆龙", "s7"],
+    "视觉综合检测": ["视觉检测", "机器视觉", "视觉定位", "尺寸测量", "外观检测"],
+    "Spring全家桶(SpringBoot/MVC)": ["spring", "springboot", "spring mvc", "spring framework"],
+    "微服务SpringCloud": ["springcloud", "微服务", "服务治理", "注册中心"],
+    "消息队列(RabbitMQ/Kafka)": ["rabbitmq", "kafka", "rocketmq", "mq", "消息队列"],
+    "AI/大模型应用(LLM)": ["llm", "大模型", "aigc", "rag", "agent", "langchain", "prompt"]
+  }
+}
